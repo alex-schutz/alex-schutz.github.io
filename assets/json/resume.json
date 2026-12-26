@@ -18,10 +18,10 @@
       "institution": "University of Oxford",
       "location": "Oxford, United Kingdom",
       "url": "https://ori.ox.ac.uk/labs/goals/",
-      "area": "Multi-Agent Planning Under Uncertainty",
+      "area": "Planning in Graph-Based Environments",
       "studyType": "DPhil Engineering Science",
       "startDate": "Oct 2023",
-	  "courses": ["Graph Reinforcement Learning", "POMDP Planning", "Multi-Agent Reinforcement Learning", "Neural Algorithmic Reasoning"],
+	  "courses": ["Graph Reinforcement Learning", "POMDP Planning", "Neural Algorithmic Reasoning"],
 	  "endDate": "Present"
     },
 	{

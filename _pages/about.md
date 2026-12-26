@@ -28,20 +28,18 @@ latest_posts:
 ---
 
 I am a PhD student in the Goal-Oriented Long-Lived Systems (GOALS) group at the Oxford Robotics Institute.
-I joined the group in 2023, being supervised by Nick Hawes and Bruno Lacerda.
+
+**I am currently open to industry positions starting in September 2027.**
 
 My research covers planning and learning in graph-based environments, covering topics like:
-- Graph Reinforcement Learning
+- Reinforcement Learning in Graph-Based Environments
 - World Models
-- Multi-Agent Reinforcement Learning
+- Planning in Robotics
 - POMDP Algorithms 
-- Neural Algorithmic Reasoning
 
 In 2023, I was awarded a prestigious scholarship from the John Monash Foundation, supporting outstanding Australians pursuing postgraduate studies overseas.
 
 Before joining the ORI, I worked as a Rapid Prototyping Engineer at Myriota, developing algorithms for ultra low-energy direct-to-orbit satellite communications.
 Prior to that, I earned a Bachelor of Engineering (Mechatronics) and a Bachelor of Maths and Computer Science from the University of Adelaide, graduating as Valedictorian.
-
-I am part of the leadership team for <a href="https://www.linkedin.com/company/robotics-inclusive" target="_blank" rel="noopener noreferrer">Robotics Inclusive</a> - please get in contact if you'd like to be involved in making the robotics community accessible to all.
 
 Read more in my [CV](/cv/).
