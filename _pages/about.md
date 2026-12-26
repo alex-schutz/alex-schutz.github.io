@@ -29,7 +29,7 @@ latest_posts:
 
 I am a PhD student in the Goal-Oriented Long-Lived Systems (GOALS) group at the Oxford Robotics Institute.
 
-**I am currently open to industry positions starting in September 2027.**
+**I am currently open to industry positions in Canada/Europe starting in September 2027.**
 
 My research covers planning and learning in graph-based environments, covering topics like:
 
