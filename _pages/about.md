@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: <em>They/Them</em> <br><strong>PhD Student</strong> @ <a href="https://ori.ox.ac.uk/labs/goals/" target="_blank" rel="noopener noreferrer">Oxford Robotics Institute</a>  •  <strong>Previously:</strong> <a href="https://statefulrobotics.com/" target="_blank" rel="noopener noreferrer">Stateful Robotics</a> | <a href="https://myriota.com/" target="_blank" rel="noopener noreferrer">Myriota</a> #/ <a href="https://ai.google/" target="_blank" rel="noopener noreferrer">GoogleAI</a> / <a href="https://openai.com/" target="_blank" rel="noopener noreferrer">OpenAI</a>  •  learn ⇄ imagine ⇆ build
+subtitle: <em>They/Them</em> <br><strong>PhD Student</strong> @ <a href="https://ori.ox.ac.uk/groups/goals" target="_blank" rel="noopener noreferrer">Oxford Robotics Institute</a>  •  <strong>Previously:</strong> <a href="https://statefulrobotics.com/" target="_blank" rel="noopener noreferrer">Stateful Robotics</a> | <a href="https://myriota.com/" target="_blank" rel="noopener noreferrer">Myriota</a> #/ <a href="https://ai.google/" target="_blank" rel="noopener noreferrer">GoogleAI</a> / <a href="https://openai.com/" target="_blank" rel="noopener noreferrer">OpenAI</a>  •  learn ⇄ imagine ⇆ build
 
 profile:
   align: right
@@ -32,10 +32,11 @@ I am a PhD student in the Goal-Oriented Long-Lived Systems (GOALS) group at the 
 **I am currently open to industry positions starting in September 2027.**
 
 My research covers planning and learning in graph-based environments, covering topics like:
+
 - Reinforcement Learning in Graph-Based Environments
 - World Models
 - Planning in Robotics
-- POMDP Algorithms 
+- POMDP Algorithms
 
 In 2023, I was awarded a prestigious scholarship from the John Monash Foundation, supporting outstanding Australians pursuing postgraduate studies overseas.
 

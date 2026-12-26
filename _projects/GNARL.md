@@ -10,7 +10,6 @@ images:
   venobox: true
 ---
 
-
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
         <a href="/assets/img/GNARL_Poster.png" data-gall="GNARL" data-title="GNARL Poster" class="venobox">
