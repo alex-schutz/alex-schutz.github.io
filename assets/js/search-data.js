@@ -44,7 +44,12 @@ ninja.data = [{
           section: "News",},{id: "news-check-out-our-blogpost-at-iclr-on-reinforcement-learning-with-graph-neural-networks",
           title: 'Check out our blogpost at ICLR on Reinforcement Learning with Graph Neural Networks...',
           description: "",
-          section: "News",},{id: "projects-detmcvi",
+          section: "News",},{id: "projects-gnarl",
+          title: 'GNARL',
+          description: "A highly scalable solver for Deterministic POMDPs",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/GNARL/";
+            },},{id: "projects-detmcvi",
           title: 'DetMCVI',
           description: "A highly scalable solver for Deterministic POMDPs",
           section: "Projects",handler: () => {
